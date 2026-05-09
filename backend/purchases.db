@@ -1,0 +1,3 @@
+{"supplierName":"usama","supplierPhone":"123","items":[{"itemCode":"123","name":"123777","price":122,"quantity":6}],"totalAmount":732,"createdAt":{"$$date":1768067808954},"_id":"5FAzWnk1CmvYKBWi"}
+{"supplierName":"Malik","supplierPhone":"42342342","items":[{"itemCode":"123","name":"123","price":122,"quantity":1}],"totalAmount":122,"createdAt":{"$$date":1768001046721},"_id":"BmaZSSA7dlV5bVob"}
+{"supplierName":"5454646546546","supplierPhone":"546546546464","items":[{"itemCode":"123","name":"123","price":122,"quantity":1}],"totalAmount":122,"createdAt":{"$$date":1767993705972},"_id":"ca0m35joF7I6hSpf"}

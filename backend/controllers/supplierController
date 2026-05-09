@@ -1,0 +1,15 @@
+const fs = require("fs");
+const path = require("path");
+const suppliersDB = require("../models/supplierModel");
+
+// Add or update suppliers
+exports.getSuppliers = (req, res) => {
+  suppliersDB
+    .find({})
+    .sort({ supplierName: 1 }) // Sort descending (latest first)
+    .exec((err, docs) => {
+      if (err)
+        return res.status(500).json({ error: "Failed to retrive suppliers." });
+      res.json(docs);
+    });
+};

@@ -1,0 +1,5 @@
+{"itemCode":"121212","name":"jordan2","price":123,"quantity":0,"createdAt":{"$$date":1755717317761},"_id":"GUlOc3x8a32odzNa"}
+{"itemCode":"123","name":"123777","price":122,"quantity":8,"createdAt":{"$$date":1756640800605},"_id":"YPTl8YgGXQS3zIDR","createdOn":"2026-01-10T17:55:56.615Z"}
+{"itemCode":"112","name":"Shoes123","price":120,"quantity":0,"createdAt":{"$$date":1756229830516},"_id":"dOYn8srDKRrnoBK5","createdOn":"2025-08-26T17:41:56.155Z"}
+{"itemCode":"123321","name":"Helmet","price":300,"quantity":1,"createdAt":{"$$date":1756230100432},"_id":"lO7T4vNnpW20fZTH"}
+{"itemCode":"1342341234134","name":"jordan2","price":1230,"quantity":15,"discount":12,"createdAt":{"$$date":1755340738255},"_id":"olwaLaGFyfNYUm28"}
